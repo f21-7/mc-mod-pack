@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "zc:op_sword",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:glint": true,
+      "minecraft:hand_equipped": true,
+      "minecraft:icon": "zc:op_sword",
+      "minecraft:display_name": { "value": "§c§lVoidreaper Blade" },
+      "minecraft:unbreakable": {},
+      "minecraft:enchantable": { "slot": "sword", "value": 15 },
+      "minecraft:damage": 8,
+      "minecraft:weapon": {},
+      "minecraft:tags": {
+        "tags": [
+          "zc:mythical",
+          "zc:no_npc_sell",
+          "minecraft:is_sword",
+          "minecraft:is_tool",
+          "minecraft:netherite_tier"
+        ]
+      }
+    }
+  }
+}

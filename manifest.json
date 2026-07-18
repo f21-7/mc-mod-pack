@@ -1,0 +1,40 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "by Zorrocraft - v2.75: Icons/lang entries for the new Mythical Gear (Owner's Luck, Voidreaper Pickaxe, Voidreaper Blade).",
+        "name": "F21's Shop",
+        "uuid": "330e38d0-15e6-42aa-af65-dafc0378c488",
+        "version": [
+            0,
+            0,
+            48
+        ],
+        "min_engine_version": [
+            1,
+            21,
+            80
+        ]
+    },
+    "modules": [
+        {
+            "description": "by Zorrocraft",
+            "type": "resources",
+            "uuid": "033260b6-cb74-435f-ac36-7c99e10f62c9",
+            "version": [
+                0,
+                0,
+                48
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "46863e58-d452-4ee1-aee6-f44c5a60514e",
+            "version": [
+                0,
+                0,
+                54
+            ]
+        }
+    ]
+}
